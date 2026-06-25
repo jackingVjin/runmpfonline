@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p run-mpf)",
+      "Bash(cp RUN_MPF.html run-mpf/index.html)"
+    ]
+  }
+}
